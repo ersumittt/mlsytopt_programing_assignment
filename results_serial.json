@@ -1,0 +1,27 @@
+{
+  "mode": "serial",
+  "num_workers": 1,
+  "batch_size": 128,
+  "epochs": 3,
+  "lr": 0.01,
+  "model_params": 545290,
+  "epoch_losses": [
+    1.6346276358265401,
+    1.3696827723851899,
+    1.2635038242010814
+  ],
+  "epoch_accuracies": [
+    51.28,
+    58.21,
+    63.6
+  ],
+  "epoch_times": [
+    95.42658138275146,
+    94.45524907112122,
+    135.51115083694458
+  ],
+  "total_time": 360.45284724235535,
+  "peak_memory_mb": 563.48046875,
+  "final_accuracy": 63.6,
+  "throughput_samples_per_sec": 416.1431963919138
+}

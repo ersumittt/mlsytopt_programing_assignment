@@ -1,0 +1,28 @@
+{
+  "mode": "distributed",
+  "num_workers": 2,
+  "batch_size": 128,
+  "global_batch_size": 256,
+  "epochs": 3,
+  "lr": 0.01,
+  "model_params": 545290,
+  "epoch_losses": [
+    1.7476454073069048,
+    1.4965037101385545,
+    1.3859154144111945
+  ],
+  "epoch_accuracies": [
+    47.51,
+    55.17,
+    59.59
+  ],
+  "epoch_times": [
+    152.26904773712158,
+    112.20053601264954,
+    111.82125949859619
+  ],
+  "total_time": 410.19863629341125,
+  "peak_memory_mb": 569.29296875,
+  "final_accuracy": 59.59,
+  "throughput_samples_per_sec": 365.6764960396075
+}
